@@ -36,7 +36,14 @@
     .skill-tags { display:flex;flex-wrap:wrap;gap:12px;justify-content:center; }
     .skill-tags span { border:1px solid #dbe7f6;background:#f5f9ff;color:#15345d;border-radius:100px;padding:11px 18px;font-weight:600; }
     .portfolio .portfolio-item .portfolio-info { position:relative;opacity:1;visibility:visible;inset:auto;background:#f5f9ff;box-shadow:none;padding:18px 20px;border-radius:0 0 12px 12px; }
-    .portfolio .portfolio-item img { aspect-ratio:4/3;object-fit:cover;width:100%;border-radius:12px 12px 0 0; }
+    .portfolio .portfolio-item img { aspect-ratio:4/3;object-fit:contain;width:100%;height:auto;background:#fff;border-radius:12px 12px 0 0; }
+    .lw8-panel {background:#f6f9ff;border:1px solid #dde8f7;border-radius:14px;padding:24px;height:100%;}
+    .lw8-panel h3 {font-size:21px;color:#173b69;margin-bottom:18px;}
+    .lw8-table th {background:#e6f0fc;color:#173b69;}
+    .lw8-panel li {margin:7px 0;}
+    .lw8-media {width:100%;aspect-ratio:16/9;display:block;border:0;border-radius:12px;background:#172743;}
+    .lw8-media audio {width:100%;}
+    .lw8-caption {font-size:14px;color:#586b80;margin-top:10px;}
     .cv-note { background:#f4f8fc;border-left:3px solid #0563bb;padding:18px 22px;border-radius:8px; }
     .service-item .icon i { color:#0563bb; }
     .contact .info-item p { overflow-wrap:anywhere; }
@@ -51,7 +58,7 @@
 <li><a href="#about"><i class="bi bi-person navicon"></i><span>About</span></a></li>
 <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i><span>Resume</span></a></li>
 <li><a href="#portfolio"><i class="bi bi-images navicon"></i><span>Portfolio</span></a></li>
-<li><a href="#services"><i class="bi bi-hdd-stack navicon"></i><span>Interests</span></a></li>
+<li><a href="#services"><i class="bi bi-hdd-stack navicon"></i><span>Services</span></a></li>
 <li><a href="#contact"><i class="bi bi-envelope navicon"></i><span>Contact</span></a></li>
 </ul>
 </nav>
@@ -102,25 +109,51 @@
 </div></div></div></section><!-- /Resume Section -->
 <!-- Portfolio Section -->
 <section class="portfolio section" id="portfolio">
-<div class="container section-title" data-aos="fade-up"><h2>Portfolio</h2><p>A snapshot of the areas I explore through projects, study and creative work.</p></div>
+<div class="container section-title" data-aos="fade-up"><h2>Portfolio</h2><p>MATLAB visualizations created for Script Programming laboratory works 3 and 4.</p></div>
 <div class="container"><div class="row gy-4">
-<div class="col-lg-4 col-md-6" data-aos="fade-up"><div class="portfolio-item"><img alt="AI wardrobe app concept illustration" class="img-fluid" src="assets/img/portfolio-wardrobe.svg"/><div class="portfolio-info"><h4>AI Wardrobe App</h4><p>Personal AI application project</p></div></div></div>
-<div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100"><div class="portfolio-item"><img alt="Software development illustration" class="img-fluid" src="assets/img/portfolio-code.svg"/><div class="portfolio-info"><h4>Programming &amp; AI</h4><p>Academic learning in software and AI</p></div></div></div>
-<div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200"><div class="portfolio-item"><img alt="Graphic design tools illustration" class="img-fluid" src="assets/img/portfolio-design.svg"/><div class="portfolio-info"><h4>Graphic Design</h4><p>Creative work with Photoshop and Illustrator</p></div></div></div>
+<div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0"><article class="portfolio-item"><img class="img-fluid" loading="lazy" width="1200" height="750" src="assets/img/matlab-lw3-cosine.png" alt="Cosine Function — MATLAB LW3: A 2D plot of f1(x) = cos(x) over the interval from −π to π."/><div class="portfolio-info"><h4>Cosine Function — MATLAB LW3</h4><p>A 2D plot of f1(x) = cos(x) over the interval from −π to π.</p></div></article></div>
+<div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100"><article class="portfolio-item"><img class="img-fluid" loading="lazy" width="1200" height="750" src="assets/img/matlab-lw3-functions.png" alt="Polynomial Functions — MATLAB LW3: Two polynomial functions displayed on the same coordinate system with a legend."/><div class="portfolio-info"><h4>Polynomial Functions — MATLAB LW3</h4><p>Two polynomial functions displayed on the same coordinate system with a legend.</p></div></article></div>
+<div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200"><article class="portfolio-item"><img class="img-fluid" loading="lazy" width="1200" height="750" src="assets/img/matlab-lw3-lab-marks.png" alt="Laboratory Marks — MATLAB LW3: A grouped bar chart comparing five laboratory marks across eight students."/><div class="portfolio-info"><h4>Laboratory Marks — MATLAB LW3</h4><p>A grouped bar chart comparing five laboratory marks across eight students.</p></div></article></div>
+<div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0"><article class="portfolio-item"><img class="img-fluid" loading="lazy" width="1200" height="750" src="assets/img/matlab-lw3-average-marks.png" alt="Average Student Marks — MATLAB LW3: A discrete stem chart displaying the average laboratory mark for each student."/><div class="portfolio-info"><h4>Average Student Marks — MATLAB LW3</h4><p>A discrete stem chart displaying the average laboratory mark for each student.</p></div></article></div>
+<div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100"><article class="portfolio-item"><img class="img-fluid" loading="lazy" width="1200" height="750" src="assets/img/matlab-lw4-exponential-surface.png" alt="Exponential Surface — MATLAB LW4: A three-dimensional surface plot of z = exp(x² + y²), using smooth color shading."/><div class="portfolio-info"><h4>Exponential Surface — MATLAB LW4</h4><p>A three-dimensional surface plot of z = exp(x² + y²), using smooth color shading.</p></div></article></div>
+<div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200"><article class="portfolio-item"><img class="img-fluid" loading="lazy" width="1200" height="750" src="assets/img/matlab-lw4-paraboloid.png" alt="Quadratic Surface — MATLAB LW4: A 3D surface visualization of f(x,y) = 1 − 2x² − 3y²."/><div class="portfolio-info"><h4>Quadratic Surface — MATLAB LW4</h4><p>A 3D surface visualization of f(x,y) = 1 − 2x² − 3y².</p></div></article></div>
 </div></div></section><!-- /Portfolio Section -->
 <!-- Services Section -->
 <section class="services section" id="services">
-<div class="container section-title" data-aos="fade-up"><h2>Areas of Interest</h2><p>The fields I am building my skills in and exploring professionally.</p></div>
-<div class="container"><div class="row gy-4">
-<div class="col-lg-4 col-md-6" data-aos="fade-up"><div class="service-item item-cyan position-relative"><div class="icon"><i class="bi bi-cpu"></i></div><h3>Artificial Intelligence</h3><p>Learning how AI can be applied to practical applications and everyday challenges.</p></div></div>
-<div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100"><div class="service-item item-orange position-relative"><div class="icon"><i class="bi bi-code-slash"></i></div><h3>Software Development</h3><p>Building a foundation in programming and web development using Python, C++, HTML and CSS.</p></div></div>
-<div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200"><div class="service-item item-teal position-relative"><div class="icon"><i class="bi bi-palette"></i></div><h3>Graphic Design</h3><p>Creating digital visuals and exploring creative concepts through Adobe design tools.</p></div></div>
-</div></div></section><!-- /Services Section -->
+<div class="container section-title" data-aos="fade-up"><h2>Services</h2><p>Programming and creative services related to my technical and design interests.</p></div>
+<div class="container">
+<div class="row gy-4 mb-4">
+<div class="col-lg-12" data-aos="fade-up"><div class="lw8-panel"><h3>Service Overview</h3><div class="table-responsive">
+<table class="table table-bordered table-striped align-middle lw8-table">
+<thead><tr><th scope="col">Service</th><th scope="col">Description</th><th scope="col">Price</th></tr></thead>
+<tbody>
+<tr><td>Website Development</td><td>Creating responsive personal websites and online portfolios.</td><td>€100</td></tr>
+<tr><td>Graphic Design</td><td>Creating logos, promotional graphics and visual branding materials.</td><td>€50</td></tr>
+<tr><td>Python Automation</td><td>Developing simple scripts to automate repetitive computer tasks.</td><td>€80</td></tr>
+</tbody></table></div><p class="lw8-caption">Illustrative starting prices for a student portfolio.</p></div></div>
+<div class="col-lg-6" data-aos="fade-up"><div class="lw8-panel"><h3>Technologies and Tools</h3>
+<ul><li>HTML and CSS<ul><li>HTML5 semantic elements</li><li>CSS3 responsive layouts</li></ul></li><li>Python</li><li>Adobe Photoshop and Illustrator</li><li>VS Code and GitHub</li></ul></div></div>
+<div class="col-lg-6" data-aos="fade-up" data-aos-delay="100"><div class="lw8-panel"><h3>Website Development Stages</h3>
+<ol><li>Discuss website goals and content requirements.</li><li>Design the page layout and visual style.</li><li>Develop the website with HTML and CSS.</li><li>Test the responsive layout and publish the website.</li></ol></div></div>
+</div>
+<div class="row gy-4 mt-2">
+<div class="col-12"><h3 class="resume-title">Media Examples</h3><p>Demonstrations of HTML5 video, YouTube embedding and audio playback.</p></div>
+<div class="col-lg-6" data-aos="fade-up"><div class="lw8-panel"><h3>Programming Video (Pexels)</h3>
+<video class="lw8-media" controls preload="metadata" playsinline poster="assets/img/matlab-lw3-functions.png"><source src="assets/media/typing-keyboard.mp4" type="video/mp4"/>Your browser does not support HTML5 video.</video>
+<p class="lw8-caption">Keyboard typing and programming footage from <a href="https://www.pexels.com/video/person-is-typing-using-computer-keyboard-7534244/" target="_blank" rel="noopener noreferrer">Pexels</a>. </p></div></div>
+<div class="col-lg-6" data-aos="fade-up" data-aos-delay="100"><div class="lw8-panel"><h3>YouTube Video</h3>
+<iframe class="lw8-media" src="https://www.youtube-nocookie.com/embed/BoUVIhtqjAw" title="YouTube video provided for Script Programming Laboratory Work 8" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+<p class="lw8-caption">Embedded using a YouTube video iframe.</p></div></div>
+<div class="col-lg-12" data-aos="fade-up"><div class="lw8-panel"><h3>Quartz Clock Audio (Pixabay)</h3>
+<audio controls preload="none" style="width:100%;"><source src="assets/media/quartz-clock-ticking.mp3" type="audio/mpeg"/>Your browser does not support HTML5 audio.</audio>
+<p class="lw8-caption">One-minute quartz clock recording from <a href="https://pixabay.com/sound-effects/quartz-clock-ticking-one-minute-253102/" target="_blank" rel="noopener noreferrer">Pixabay</a>. </p></div></div>
+</div>
+</div></section><!-- /Services Section -->
 <!-- Contact Section -->
 <section class="contact section" id="contact">
 <div class="container section-title" data-aos="fade-up"><h2>Contact</h2><p>Professional interests and location.</p></div>
 <div class="container" data-aos="fade-up"><div class="row gy-4 justify-content-center"><div class="col-lg-8"><div class="info-item d-flex"><i class="bi bi-geo-alt flex-shrink-0"></i><div><h3>Based in</h3><p>Vilnius, Lithuania</p></div></div>
-<div class="cv-note mt-4"><strong>Let's connect through professional channels.</strong><p class="mb-0">Public profile links can be added here when available. Personal phone numbers and private email addresses are not displayed on this website.</p></div>
+<div class="cv-note mt-4"><strong>Let's connect through professional channels.</strong><p class="mb-0">Open to discussing programming, AI and visual design projects. Contact details can be shared upon request.</p></div>
 </div></div></div></section><!-- /Contact Section -->
 </main>
 <footer class="footer position-relative light-background" id="footer">
