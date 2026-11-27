@@ -1,0 +1,307 @@
+/* LW9 - Custom CSS styles */
+/* Task 2: Fonts, headings and paragraphs */
+:root {
+    --accent-color: #a45179;
+    --heading-color: #3f3540;
+    --default-color: #494149;
+    --surface: #f8f5f7;
+}
+
+body {
+    font-family: "Roboto", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Poppins", Arial, sans-serif;
+    color: var(--heading-color);
+}
+
+h1 { font-size: 40px; font-weight: 700; }
+h2 { font-size: 32px; font-weight: 600; }
+h3 { font-size: 24px; font-weight: 600; }
+h4 { font-size: 19px; font-weight: 600; }
+h5 { font-size: 16px; font-weight: 600; }
+h6 { font-size: 14px; font-weight: 500; }
+
+p {
+    color: #554e55;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 16px;
+}
+
+.section-title h2 {
+    color: #74445e;
+    font-size: 32px;
+}
+
+.section-title h2::after {
+    background: var(--accent-color);
+}
+
+.hero h2 {
+    color: white;
+    font-size: 52px;
+}
+
+.hero p {
+    color: white;
+    font-size: 23px;
+}
+
+.about .content h2 {
+    color: #74445e;
+    font-size: 24px;
+}
+
+/* Task 3: Links and buttons */
+a {
+    color: #944769;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: #6d3250;
+    text-decoration: underline;
+}
+
+button, .btn, .button, input[type="submit"] {
+    background: #a45179;
+    color: white;
+    border: 1px solid #a45179;
+    border-radius: 6px;
+    padding: 10px 16px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover, .btn:hover, .button:hover, input[type="submit"]:hover {
+    background: #874061;
+    color: white;
+}
+
+button:active, .btn:active, .button:active, input[type="submit"]:active {
+    background: #663049;
+}
+
+/* Task 4: Spacing and content blocks */
+#about {
+    padding-top: 75px;
+    padding-bottom: 75px;
+}
+
+#about .content {
+    padding: 20px;
+    border: 1px solid #e9dfe5;
+    border-radius: 8px;
+    background: #fff;
+}
+
+#about img {
+    border-radius: 8px;
+    border: 1px solid #eee5ea;
+}
+
+#resume {
+    padding-top: 75px;
+    padding-bottom: 75px;
+    background: #fbf9fa;
+}
+
+#resume .resume-title {
+    margin-top: 20px;
+    margin-bottom: 18px;
+}
+
+#resume .resume-item {
+    padding: 16px 18px 16px 24px;
+    margin-bottom: 15px;
+    background: white;
+    border: 1px solid #e9dfe5;
+    border-left: 3px solid #a45179;
+    border-radius: 6px;
+}
+
+#resume .resume-item::before {
+    display: none;
+}
+
+#portfolio {
+    padding-top: 75px;
+    padding-bottom: 75px;
+}
+
+#portfolio .portfolio-item {
+    height: 100%;
+    border: 1px solid #e7e1e5;
+    border-radius: 8px;
+    overflow: hidden;
+    background: white;
+}
+
+#portfolio .portfolio-item img {
+    padding: 8px;
+    border-radius: 0;
+}
+
+#portfolio .portfolio-info {
+    background: #f8f5f7;
+    padding: 15px;
+    border-radius: 0;
+}
+
+/* Task 5: Navigation and back-to-top button */
+/* Component 1: changes to background, border and radius */
+.navmenu a {
+    background: #f3eaef;
+    color: #754c60;
+    border: 1px solid #e1d4dc;
+    border-radius: 12px;
+    padding: 0 18px;
+}
+
+.navmenu a:hover, .navmenu a.active {
+    background: #a45179;
+    color: white;
+    border-color: #a45179;
+    text-decoration: none;
+}
+
+/* Component 2: changes to size, background and shape */
+.scroll-top {
+    width: 46px;
+    height: 46px;
+    background: #a45179;
+    border: 1px solid #8f4266;
+    border-radius: 8px;
+}
+
+.scroll-top:hover {
+    background: #874061;
+    color: white;
+    text-decoration: none;
+}
+
+/* Task 6: Readability and consistent colours */
+.skill-tags span {
+    background: #f8f2f5;
+    border-color: #e6dbe1;
+    color: #694659;
+}
+
+.lw8-panel {
+    background: #fcfafb;
+    border: 1px solid #e9e1e6;
+    border-radius: 8px;
+}
+
+.lw8-panel h3 {
+    color: #74445e;
+}
+
+.contact .info-item i {
+    color: #a45179;
+}
+
+.cv-note {
+    background: #f8f2f5;
+    border-left: 3px solid #a45179;
+}
+
+/* Complementary task 1: Ordered and unordered lists */
+#services .lw8-panel > ul,
+#services .lw8-panel > ol {
+    list-style: none;
+    padding-left: 0;
+    counter-reset: step;
+}
+
+#services .lw8-panel > ul > li,
+#services .lw8-panel > ol > li {
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 12px;
+}
+
+#services .lw8-panel > ul > li::before {
+    content: "•";
+    position: absolute;
+    left: 8px;
+    color: #a45179;
+    font-weight: bold;
+}
+
+#services .lw8-panel > ol > li {
+    counter-increment: step;
+}
+
+#services .lw8-panel > ol > li::before {
+    content: counter(step) ".";
+    position: absolute;
+    left: 4px;
+    color: #a45179;
+    font-weight: bold;
+}
+
+/* Nested list has a different marker and background */
+#services .lw8-panel > ul > li > ul {
+    list-style: square;
+    margin-top: 8px;
+    padding: 8px 12px 8px 28px;
+    background: #f4edf1;
+    border-radius: 4px;
+}
+
+#services .lw8-panel > ul > li > ul > li {
+    padding-left: 0;
+    margin-bottom: 5px;
+}
+
+/* Complementary task 2: Table styling */
+#services .lw8-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#services .lw8-table th,
+#services .lw8-table td {
+    padding: 12px;
+    text-align: center;
+    vertical-align: middle;
+    border: 1px solid #e8dce3;
+}
+
+#services .lw8-table thead th {
+    color: white;
+    background: #8e4c6e;
+    font-weight: 600;
+}
+
+#services .lw8-table tbody tr:nth-child(odd) td {
+    background: #ffffff;
+}
+
+#services .lw8-table tbody tr:nth-child(even) td {
+    background: #f7f1f4;
+}
+
+#services .lw8-table tbody tr:hover td {
+    background: #f0e2ea;
+}
+
+@media (max-width: 767px) {
+    #about, #resume, #portfolio {
+        padding-top: 55px;
+        padding-bottom: 55px;
+    }
+
+    #about .content {
+        padding: 15px;
+    }
+
+    .hero h2 {
+        font-size: 40px;
+    }
+}
