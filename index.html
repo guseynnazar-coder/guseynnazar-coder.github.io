@@ -62,6 +62,12 @@
       </a>
      </li>
      <li>
+      <a href="#progress">
+       <i class="bi bi-bar-chart navicon"></i>
+       <span>Skill Progress</span>
+      </a>
+     </li>
+     <li>
       <a href="#services">
        <i class="bi bi-hdd-stack navicon">
        </i>
@@ -114,6 +120,11 @@
      <p>
       Combining software, artificial intelligence and creative design.
      </p>
+    <!-- LW10: Two shapes animated with CSS -->
+    <div class="about-shapes" aria-hidden="true">
+      <div class="shape-circle"></div>
+      <div class="shape-triangle"></div>
+    </div>
     </div>
     <div class="container">
      <div class="row gy-4 justify-content-center">
@@ -423,6 +434,109 @@
     </div>
    </section>
    <!-- /Portfolio Section -->
+   <!-- LW10 Mandatory task: User competency progress module -->
+   <section class="section progress-section" id="progress">
+    <div class="container section-title">
+      <h2>Skill Progress</h2>
+      <p>My skills and learning progress in programming and design.</p>
+    </div>
+
+    <div class="container">
+      <div class="progress-overview">
+        <div class="progress-info">
+          <div>
+            <span>Total Experience</span>
+            <strong>380 XP</strong>
+          </div>
+          <div>
+            <span>Current Level</span>
+            <strong>Level 4</strong>
+          </div>
+          <div>
+            <span>Rank</span>
+            <strong>Professional</strong>
+          </div>
+        </div>
+
+        <!-- Level 4 starts at 300 XP. 400 XP is an optional personal goal. -->
+        <div class="experience-bar-area">
+          <p>Progress to my 400 XP personal goal: 380 / 400 XP (95%)</p>
+          <div class="experience-track" role="progressbar" aria-label="Experience toward 400 XP personal goal" aria-valuenow="380" aria-valuemin="0" aria-valuemax="400">
+            <div class="experience-fill"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="progress-statistics">
+        <div>
+          <span>Total Skills</span>
+          <strong>8</strong>
+        </div>
+        <div>
+          <span>Completed Skills</span>
+          <strong>3</strong>
+        </div>
+        <div>
+          <span>Completion Rate</span>
+          <strong>37.5%</strong>
+        </div>
+      </div>
+
+      <h3 class="board-title">Skill Kanban Board</h3>
+      <div class="kanban-board">
+        <div class="kanban-column planned">
+          <h3>Planned</h3>
+          <article class="progress-card">
+            <h4>HTML Basics</h4>
+            <p>Status: <strong>Planned</strong></p>
+            <span>30 XP</span>
+          </article>
+          <article class="progress-card">
+            <h4>Git and GitHub</h4>
+            <p>Status: <strong>Planned</strong></p>
+            <span>35 XP</span>
+          </article>
+        </div>
+        <div class="kanban-column working">
+          <h3>In Progress</h3>
+          <article class="progress-card">
+            <h4>Adobe Illustrator</h4>
+            <p>Status: <strong>In Progress</strong></p>
+            <span>40 XP</span>
+          </article>
+          <article class="progress-card">
+            <h4>MATLAB</h4>
+            <p>Status: <strong>In Progress</strong></p>
+            <span>45 XP</span>
+          </article>
+          <article class="progress-card">
+            <h4>Python</h4>
+            <p>Status: <strong>In Progress</strong></p>
+            <span>50 XP</span>
+          </article>
+        </div>
+        <div class="kanban-column completed">
+          <h3>Completed</h3>
+          <article class="progress-card">
+            <h4>CSS Styling</h4>
+            <p>Status: <strong>Completed</strong></p>
+            <span>55 XP</span>
+          </article>
+          <article class="progress-card">
+            <h4>C++ Programming</h4>
+            <p>Status: <strong>Completed</strong></p>
+            <span>60 XP</span>
+          </article>
+          <article class="progress-card">
+            <h4>Graphic Design</h4>
+            <p>Status: <strong>Completed</strong></p>
+            <span>65 XP</span>
+          </article>
+        </div>
+      </div>
+    </div>
+   </section>
+   <!-- End LW10 progress module -->
    <!-- Services Section -->
    <section class="services section" id="services">
     <div class="container section-title">

@@ -1,23 +1,32 @@
-LW9 - CV Website (Simple Version)
+LW10 - CV Website (Simple and Readable)
 
-Open index.html in a browser.
+Open index.html in your browser.
 
-FILES
-index.html           Website sections and content
-assets/css/main.css  Main layout stylesheet
-assets/css/custom.css  LW9 style changes (mandatory + complementary)
-assets/js/main.js    Navigation, scrolling and typed text
-assets/img/          Images and recreated MATLAB chart examples
-assets/media/        Offline examples for LW8
+Mandatory LW10:
+- New Skill Progress section and navigation menu item.
+- 8 skills with statuses and XP values (20-80 XP each).
+- Planned / In Progress / Completed Kanban columns.
+- Total XP: 380, Level 4, Rank Professional.
+- Personal 400 XP goal bar: 380/400 (95%).
+  The assignment specifies levels only up to Level 4 (300+ XP),
+  so the 400 XP target is labelled as a personal goal, not Level 5.
+- Statistics: 8 total skills, 3 completed, 37.5%.
 
-CSS TASKS
-1. custom.css is loaded after main.css in index.html.
-2. Fonts, headings and paragraphs.
-3. Links and buttons, including hover/active.
-4. Spacing and borders for About, Resume and Portfolio.
-5. Navigation and back-to-top button, at least 3 changes each.
-6. Contrast and mobile layout.
-Complementary: list pseudo-elements/counters, nested list, table header, zebra and hover.
+Complementary LW10:
+- Animated gradient in Services.
+- Animated circle and triangle in About.
 
-The MATLAB figures are recreations from descriptions and not original files.
-GitHub upload must be done manually.
+Where to explain:
+- index.html: navigation, About shapes, #progress section.
+- assets/css/custom.css: LW10 styles at the bottom, labelled by task.
+
+Previous LW9 sections and styles are preserved.
+No LW12 JavaScript functionality is added to the new progress module.
+Original MATLAB images were not provided in LW9; stored figures are recreations.
+Upload the contents of this folder to your GitHub Pages repository manually.
+
+Navigation update:
+On desktop the left navigation menu is always fully visible.
+The main content is moved to the right so it does not overlap the menu.
+On smaller screens the existing collapsible navigation still works.
+The changes are at the end of assets/css/custom.css.
