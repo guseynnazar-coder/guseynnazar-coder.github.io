@@ -581,3 +581,101 @@ button:active, .btn:active, .button:active, input[type="submit"]:active {
         margin-left: 190px;
     }
 }
+
+/* Laboratory Work 11 */
+#contactForm {
+    max-width: 760px;
+    margin: 20px auto;
+}
+#contactForm .field-error {
+    display: block;
+    color: #b42318;
+    font-size: 13px;
+    margin-top: 4px;
+}
+#contactForm .lw11-invalid {
+    border-color: #b42318;
+}
+.lw11-buttons {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+#contactForm button {
+    padding: 10px 24px;
+    border: 0;
+    border-radius: 6px;
+    background: var(--accent-color, #0563bb);
+    color: white;
+    cursor: pointer;
+}
+#contactForm button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+#contactForm #clearButton {
+    background: #666;
+}
+#formResult, #averageResult {
+    max-width: 760px;
+    margin: 15px auto;
+    overflow-wrap: anywhere;
+}
+#formResult:not([hidden]) {
+    padding: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+#formResult p {
+    margin: 4px 0;
+}
+#averageResult {
+    font-weight: bold;
+}
+
+#contactForm .row {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 16px;
+    margin: 0;
+}
+#contactForm .row > div {
+    width: auto;
+    padding: 0;
+    grid-column: span 6;
+}
+#contactForm .row > .col-md-6 {
+    grid-column: span 3;
+}
+#contactForm .row > .col-md-4 {
+    grid-column: span 2;
+}
+#contactForm label {
+    display: block;
+    margin-bottom: 6px;
+}
+#contactForm .form-control {
+    display: block;
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #b8b8b8;
+    border-radius: 6px;
+    font: inherit;
+    background: white;
+    color: var(--default-color);
+}
+#contactForm .form-control.lw11-invalid {
+    border-color: #b42318;
+}
+#contactForm .col-md-4 label {
+    min-height: 3em;
+}
+@media (max-width: 767px) {
+    #contactForm .row > .col-md-6,
+    #contactForm .row > .col-md-4 {
+        grid-column: span 6;
+    }
+    #contactForm .col-md-4 label {
+        min-height: 0;
+    }
+}

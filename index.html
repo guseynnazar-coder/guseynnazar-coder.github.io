@@ -751,7 +751,60 @@
       </div>
      </div>
     </div>
-   </section>
+   
+<div class="container mt-4" id="lw11-contact">
+  <form id="contactForm" novalidate>
+    <div class="row g-3">
+      <div class="col-md-6">
+        <label for="firstName" class="form-label">First name</label>
+        <input class="form-control" id="firstName" name="firstName" type="text" required aria-describedby="firstNameError">
+        <small class="field-error" id="firstNameError" aria-live="polite"></small>
+      </div>
+      <div class="col-md-6">
+        <label for="lastName" class="form-label">Last name</label>
+        <input class="form-control" id="lastName" name="lastName" type="text" required aria-describedby="lastNameError">
+        <small class="field-error" id="lastNameError" aria-live="polite"></small>
+      </div>
+      <div class="col-md-6">
+        <label for="email" class="form-label">Email address</label>
+        <input class="form-control" id="email" name="email" type="email" required aria-describedby="emailError">
+        <small class="field-error" id="emailError" aria-live="polite"></small>
+      </div>
+      <div class="col-md-6">
+        <label for="phone" class="form-label">Phone number</label>
+        <input class="form-control" id="phone" name="phone" type="tel" inputmode="numeric" placeholder="+370 6xx xxxxx" required aria-describedby="phoneError">
+        <small class="field-error" id="phoneError" aria-live="polite"></small>
+      </div>
+      <div class="col-12">
+        <label for="address" class="form-label">Address</label>
+        <input class="form-control" id="address" name="address" type="text" required aria-describedby="addressError">
+        <small class="field-error" id="addressError" aria-live="polite"></small>
+      </div>
+      <div class="col-md-4">
+        <label for="rating1" class="form-label">How would you rate the website design?</label>
+        <input class="form-control" id="rating1" name="rating1" type="number" min="1" max="10" step="1" placeholder="1–10" required aria-describedby="rating1Error">
+        <small class="field-error" id="rating1Error" aria-live="polite"></small>
+      </div>
+      <div class="col-md-4">
+        <label for="rating2" class="form-label">How would you rate the website content?</label>
+        <input class="form-control" id="rating2" name="rating2" type="number" min="1" max="10" step="1" placeholder="1–10" required aria-describedby="rating2Error">
+        <small class="field-error" id="rating2Error" aria-live="polite"></small>
+      </div>
+      <div class="col-md-4">
+        <label for="rating3" class="form-label">How easy is the website to use?</label>
+        <input class="form-control" id="rating3" name="rating3" type="number" min="1" max="10" step="1" placeholder="1–10" required aria-describedby="rating3Error">
+        <small class="field-error" id="rating3Error" aria-live="polite"></small>
+      </div>
+      <div class="col-12 lw11-buttons">
+        <button type="submit" id="submitButton" disabled>Submit</button>
+        <button type="button" id="clearButton">Clear</button>
+      </div>
+    </div>
+  </form>
+  <div id="formResult" aria-live="polite" hidden></div>
+  <p id="averageResult" aria-live="polite"></p>
+</div>
+</section>
    <!-- /Contact Section -->
   </main>
   <footer class="footer position-relative light-background" id="footer">
@@ -797,6 +850,7 @@
   <!-- Main JS File -->
   <script src="assets/js/main.js">
   </script>
- </body>
+ <script src="assets/js/custom.js"></script>
+</body>
 </html>
 
