@@ -122,3 +122,137 @@ document.addEventListener('DOMContentLoaded', function () {
 
     updateButton();
 });
+
+// LW12 - Interactive skill progress
+document.addEventListener('DOMContentLoaded', function () {
+    const skills = [
+        { name: 'HTML Basics', status: 'Planned', xp: 30 },
+        { name: 'Git and GitHub', status: 'Planned', xp: 35 },
+        { name: 'Adobe Illustrator', status: 'In Progress', xp: 40 },
+        { name: 'MATLAB', status: 'In Progress', xp: 45 },
+        { name: 'Python', status: 'In Progress', xp: 50 },
+        { name: 'CSS Styling', status: 'Completed', xp: 55 },
+        { name: 'C++ Programming', status: 'Completed', xp: 60 },
+        { name: 'Graphic Design', status: 'Completed', xp: 65 }
+    ];
+
+    const statuses = ['Planned', 'In Progress', 'Completed'];
+    const columns = {
+        'Planned': document.getElementById('plannedSkills'),
+        'In Progress': document.getElementById('workingSkills'),
+        'Completed': document.getElementById('finishedSkills')
+    };
+    const storageKey = 'huseynSkillProgress';
+
+    function saveSkills() {
+        try {
+            localStorage.setItem(storageKey, JSON.stringify(skills));
+        } catch (error) {
+            console.warn('Skill progress could not be saved.', error);
+        }
+    }
+
+    function loadSkills() {
+        try {
+            const saved = JSON.parse(localStorage.getItem(storageKey));
+            if (Array.isArray(saved)) {
+                skills.forEach(function (skill) {
+                    const oldSkill = saved.find(function (item) {
+                        return item && item.name === skill.name;
+                    });
+                    if (oldSkill && statuses.includes(oldSkill.status)) {
+                        skill.status = oldSkill.status;
+                    }
+                });
+            }
+        } catch (error) {
+            console.warn('Using initial skill progress.', error);
+        }
+    }
+
+    function renderSkills() {
+        statuses.forEach(function (status) {
+            columns[status].replaceChildren();
+        });
+
+        skills.forEach(function (skill, index) {
+            const card = document.createElement('article');
+            card.className = 'progress-card';
+
+            const name = document.createElement('h4');
+            name.textContent = skill.name;
+            const xp = document.createElement('span');
+            xp.textContent = skill.xp + ' XP';
+            const select = document.createElement('select');
+            select.setAttribute('aria-label', 'Status of ' + skill.name);
+
+            statuses.forEach(function (status) {
+                const option = document.createElement('option');
+                option.value = status;
+                option.textContent = status;
+                select.appendChild(option);
+            });
+            select.value = skill.status;
+            select.addEventListener('change', function () {
+                changeStatus(index, select.value);
+            });
+
+            card.append(name, xp, select);
+            columns[skill.status].appendChild(card);
+        });
+    }
+
+    function changeStatus(index, status) {
+        skills[index].status = status;
+        saveSkills();
+        renderSkills();
+        updateProgress();
+    }
+
+    function getLevel(xp) {
+        if (xp >= 300) {
+            return { level: 4, rank: 'Professional', start: 300, next: 300 };
+        } else if (xp >= 150) {
+            return { level: 3, rank: 'Specialist', start: 150, next: 300 };
+        } else if (xp >= 50) {
+            return { level: 2, rank: 'Trainee', start: 50, next: 150 };
+        } else {
+            return { level: 1, rank: 'Beginner', start: 0, next: 50 };
+        }
+    }
+
+    function updateProgress() {
+        let totalXP = 0;
+        let completed = 0;
+        skills.forEach(function (skill) {
+            if (skill.status === 'Completed') {
+                totalXP += skill.xp;
+                completed++;
+            }
+        });
+
+        const level = getLevel(totalXP);
+        document.getElementById('totalXP').textContent = totalXP + ' XP';
+        document.getElementById('currentLevel').textContent = 'Level ' + level.level;
+        document.getElementById('currentRank').textContent = level.rank;
+        document.getElementById('totalSkills').textContent = skills.length;
+        document.getElementById('completedSkills').textContent = completed;
+        document.getElementById('completionRate').textContent = (completed / skills.length * 100) + '%';
+
+        let percent = 100;
+        if (level.level < 4) {
+            percent = (totalXP - level.start) / (level.next - level.start) * 100;
+        }
+        document.getElementById('experienceFill').style.width = percent + '%';
+        document.getElementById('experienceTrack').setAttribute('aria-valuenow', percent);
+        if (level.level === 4) {
+            document.getElementById('experienceText').textContent = 'Maximum level reached (100%)';
+        } else {
+            document.getElementById('experienceText').textContent = totalXP + ' / ' + level.next + ' XP to next level (' + Math.round(percent) + '%)';
+        }
+    }
+
+    loadSkills();
+    renderSkills();
+    updateProgress();
+});

@@ -367,7 +367,7 @@ button:active, .btn:active, .button:active, input[type="submit"]:active {
 }
 
 .experience-fill {
-    width: 95%;
+    width: 0%;
     height: 100%;
     background: #a45179;
     border-radius: 10px;
@@ -678,4 +678,23 @@ button:active, .btn:active, .button:active, input[type="submit"]:active {
     #contactForm .col-md-4 label {
         min-height: 0;
     }
+}
+
+/* LW12 - Skill status selection */
+.progress-card select {
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+    padding: 6px;
+    border: 1px solid #e5e0e4;
+    border-radius: 6px;
+    background: white;
+    color: #74445e;
+    font: inherit;
+    font-size: 13px;
+}
+
+.progress-card select:focus {
+    outline: 2px solid #a45179;
+    outline-offset: 2px;
 }
